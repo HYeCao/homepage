@@ -1,6 +1,6 @@
 
 # 📝 Selected Publications 
-+ **[Tool-Aware Optimization with Entropy Guidance for Efficient Agentic Reinforcement Learning](https://arxiv.org/abs/2606.03762)** \
++ **[Which Trajectories Should an Agent Learn From? Tool-Aware Online Data Curation for Agentic Reinforcement Learning](https://arxiv.org/abs/2606.03762)** \
 **Hongye Cao**, Nuo Yan, Haoyuan Deng, Ziwei Wang, Tianpei Yang, Jing Huo, Yuyao Zhang, Yang Gao \
 arXiv, 2026 \
 [Papar](https://arxiv.org/abs/2606.03762) [Code](https://github.com/WhyNot22222/TAO-RL)
